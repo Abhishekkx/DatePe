@@ -1,0 +1,106 @@
+.page {
+  width: min(56rem, 100% - 2.5rem);
+  margin-inline: auto;
+  padding-block: 2rem 5rem;
+}
+
+.page h1 {
+  font-size: clamp(2.6rem, 1.4rem + 5vw, 5.4rem);
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+}
+
+.lead {
+  margin-block: 1.5rem 3rem;
+  max-width: 42rem;
+  font-size: 1.3rem;
+}
+
+.sheet {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: var(--paper);
+  display: grid;
+  gap: 1.1rem;
+}
+
+.sheet + .sheet {
+  border-top: 2px solid var(--ink);
+}
+
+.sheet p {
+  max-width: 42rem;
+}
+
+.sheet + a {
+  margin-top: 2rem;
+}
+
+.factors li {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  padding-block: 1rem;
+}
+
+.weight {
+  font-size: 2.9rem;
+  font-weight: 800;
+  line-height: 0.9;
+  font-variation-settings: var(--narrow);
+  letter-spacing: -0.03em;
+}
+
+.factors h3 {
+  font-size: 1.3rem;
+  line-height: 1.1;
+}
+
+.bar {
+  display: block;
+  height: 0.55rem;
+  margin-block: 0.4rem 0.6rem;
+  background: var(--pencil);
+}
+
+.parts {
+  color: var(--ink-soft);
+}
+
+.caps {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 42rem;
+}
+
+.caps th {
+  font-weight: 400;
+  text-align: left;
+}
+
+.caps td {
+  text-align: right;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.caps th,
+.caps td {
+  padding-block: 0.55rem;
+  border-top: 1px solid var(--line);
+}
+
+.plain,
+.sources {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 42rem;
+}
+
+.sources a {
+  font-weight: 600;
+}
+
+@media (max-width: 30rem) {
+  .factors li {
+    grid-template-columns: 3.4rem minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,101 @@
+.lead {
+  margin-block: 0.6rem 1.25rem;
+  max-width: 36rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  line-height: 1.35;
+}
+
+.table th {
+  text-align: left;
+  font-weight: 400;
+  padding: 0.5rem 1rem 0.5rem 0;
+  vertical-align: top;
+}
+
+.table td {
+  text-align: right;
+  vertical-align: top;
+  padding-block: 0.5rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.table td[data-lost] {
+  color: var(--dont);
+  font-weight: 700;
+}
+
+.factor {
+  border-top: 2px solid var(--ink);
+}
+
+.table .factor > * {
+  padding-top: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.table tbody tr:last-child > * {
+  padding-bottom: 1.2rem;
+}
+
+.note {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.label {
+  font-weight: 600;
+}
+
+.basis {
+  margin-left: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.finding,
+.correction {
+  display: block;
+}
+
+.correction {
+  margin-top: 0.3rem;
+  padding: 0.4rem 0.7rem;
+  background: var(--backdrop-light);
+}
+
+.table tfoot tr:first-child {
+  border-top: 2px solid var(--ink);
+}
+
+.table tfoot th,
+.table tfoot td {
+  font-weight: 600;
+}
+
+.table tfoot .finding {
+  font-weight: 400;
+}
+
+.table .final > * {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+@media print {
+  .table tr {
+    break-inside: avoid;
+  }
+
+  .correction {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,117 @@
+.lead {
+  margin-top: 0.6rem;
+  max-width: 36rem;
+}
+
+.live {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin-block: 1rem 0.25rem;
+  padding-block: 0.75rem;
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  background: var(--paper);
+}
+
+.live p {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.live strong {
+  min-width: 1.35em;
+  font-size: 2.6rem;
+  font-weight: 800;
+  font-variation-settings: var(--narrow);
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.fix {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+  gap: 0.9rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.fix input {
+  appearance: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: 0;
+  border: 2px solid var(--ink);
+  border-radius: 0.25rem;
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.fix input:checked {
+  background: no-repeat center / 1.5rem
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cf0f5b' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5c2 1.6 3.6 3.6 4.9 6C12 12.500 15.500 8 20.500 4'/%3E%3C/svg%3E");
+}
+
+.fix:hover .title {
+  color: var(--pencil);
+}
+
+.text {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.kind {
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.gain {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--good);
+  line-height: 1.2;
+  text-align: right;
+}
+
+.gain small {
+  display: block;
+  max-width: 6rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.paper {
+  display: none;
+}
+
+@media (max-width: 30rem) {
+  .live {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}
+
+@media print {
+  .paper {
+    display: block;
+  }
+
+  .fix {
+    padding-block: 0.15cm;
+    break-inside: avoid;
+  }
+}

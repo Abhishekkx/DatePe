@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.DS_Store
+
+# secrets
+.env*
+!.env.example
+
+# copied from node_modules at build time
+public/mediapipe
+
+# personal test photos never go in git
+/test-photos
